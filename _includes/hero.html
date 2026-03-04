@@ -1,0 +1,31 @@
+<div class="hero-brand glass-panel">
+    <img src="{% if site.author.avatar contains '://' %}{{ site.author.avatar }}{% else %}{{ site.author.avatar | relative_url }}{% endif %}"
+        alt="{{ site.author.name }}" class="hero-avatar">
+    <h1>Hi, I'm {{ site.author.name | split: " " | first }} 👋</h1>
+    <p class="lead">Ph.D. Student in Graph Representation Learning at {{ site.author.bio }}<br />Based in {{
+        site.author.location }}</p>
+    <div class="hero-actions">
+        {% if site.author.googlescholar %}
+        <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            <i class="ai ai-google-scholar"></i> Scholar
+        </a>
+        {% endif %}
+        {% if site.author.github %}
+        <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer"
+            class="btn btn--outline">
+            <i class="fab fa-github"></i> GitHub
+        </a>
+        {% endif %}
+        {% if site.author.linkedin %}
+        <a href="https://linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer"
+            class="btn btn--outline">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        {% endif %}
+        {% if site.author.email %}
+        <a href="mailto:{{ site.author.email }}" class="btn btn--outline">
+            <i class="fas fa-envelope"></i> Contact
+        </a>
+        {% endif %}
+    </div>
+</div>

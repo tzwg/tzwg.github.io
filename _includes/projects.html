@@ -1,0 +1,20 @@
+<div class="projects-grid">
+    {% for project in site.data.projects %}
+    <div class="project-card glass-panel">
+        <h3 class="project-title">{{ project.title }}</h3>
+        <p class="project-desc">{{ project.description }}</p>
+        <div class="project-tech">
+            {% for tech in project.technologies %}
+            <span>{{ tech }}</span>
+            {% endfor %}
+        </div>
+        {% if project.link %}
+        <div class="project-links">
+            <a href="{{ project.link }}" target="_blank" rel="noopener noreferrer">
+                {{ project.link_text | default: "Learn more" }} <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+        {% endif %}
+    </div>
+    {% endfor %}
+</div>

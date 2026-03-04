@@ -1,0 +1,17 @@
+- title: "Graph Representation Learning Toolkit"
+  description: "An open-source library for training and evaluating large-scale graph neural networks."
+  technologies: ["Python", "PyTorch", "NetworkX"]
+  link: "https://github.com/tzwg/grl-toolkit"
+  link_text: "View on GitHub"
+
+- title: "Distributed Training Simulator"
+  description: "A simulator to analyze communication bottlenecks in distributed ML training."
+  technologies: ["C++", "MPI", "Python"]
+  link: "https://github.com/tzwg/dist-sim"
+  link_text: "View on GitHub"
+
+- title: "AI Portfolio Redesign"
+  description: "A modern glassmorphism brand portal rebuilt with Jekyll and generative AI."
+  technologies: ["Jekyll", "SCSS", "Liquid"]
+  link: "#"
+  link_text: "View details"

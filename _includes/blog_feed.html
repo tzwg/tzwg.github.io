@@ -1,0 +1,13 @@
+<div class="blog-feed">
+    {% for post in site.posts limit:3 %}
+    <article class="blog-preview glass-panel" style="margin-bottom: 2rem;">
+        <h3 style="margin-top: 0;"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p class="page__meta"><i class="far fa-clock" aria-hidden="true"></i> {{ post.date | date: "%B %-d, %Y" }}</p>
+        <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+        <a href="{{ post.url | relative_url }}" class="btn btn--outline"
+            style="font-size: 0.8rem; padding: 0.5rem 1rem;">Read More</a>
+    </article>
+    {% else %}
+    <p class="page__lead">No blog posts yet. Stay tuned!</p>
+    {% endfor %}
+</div>

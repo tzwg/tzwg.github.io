@@ -2,11 +2,13 @@
 permalink: /
 title: ""
 excerpt: ""
-author_profile: true
+author_profile: false
 redirect_from: 
   - /about/
   - /about.html
 ---
+
+{% include hero.html %}
 
 {% if site.google_scholar_stats_use_cdn %}
 {% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
@@ -17,11 +19,16 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in the Distributed Computing Research Group ([DC@KTH](https://dcatkth.github.io/)) at the Software and Computer Systems (SCS) division within the EECS School of [KTH Royal Institute of Technology](https://www.kth.se/). My Ph.D. topic is Graph Representation Learning in Graph-based Machine Learning. I am interested in data science, machine learning and deep learning research and how state-of-the-art predictive and analytical models could generate value in the industry and real-world applications. Previously, I have worked on research projects in computer vision, natural language processing, reinforcement learning, distributed training, combinatorial optimizations, and graph representation learning. 
+<div class="glass-panel" style="margin-bottom: 3rem;">
+  <h2 style="margin-top: 0;">👨‍💻 About Me</h2>
+  <p>I am a Ph.D. student in the Distributed Computing Research Group (<a href="https://dcatkth.github.io/">DC@KTH</a>) at the Software and Computer Systems (SCS) division within the EECS School of <a href="https://www.kth.se/">KTH Royal Institute of Technology</a>. My Ph.D. topic is Graph Representation Learning in Graph-based Machine Learning. I am interested in data science, machine learning and deep learning research and how state-of-the-art predictive and analytical models could generate value in the industry and real-world applications. Previously, I have worked on research projects in computer vision, natural language processing, reinforcement learning, distributed training, combinatorial optimizations, and graph representation learning.</p>
+</div>
 
-<!-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+<h2 class="section-title">🚀 Side Projects</h2>
+{% include projects.html %}
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
+<h2 class="section-title">✍️ Latest Blog Posts</h2>
+{% include blog_feed.html %}
 
 
 <!-- # 🔥 News
